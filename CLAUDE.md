@@ -1,0 +1,2 @@
+# NsAI Cloud instructions
+Run python nsai.py verify only. No authenticated external jobs or scheduler exist yet. Stop HOLD; never create a substitute job or bypass this gate, manually run a trial, modify any MAIN25, change quality, send private files, or access site APIs. Public repository intentionally has no official text database; use the owner-only bundle in an approved private workspace, never commit it here. Return verify output and blockers, no invented trial results.
